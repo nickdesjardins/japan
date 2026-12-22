@@ -12,9 +12,9 @@ export type PrepVideo = {
 };
 
 /**
- * A click-to-load facade. Nothing is requested from YouTube until you press
- * play, so a page with ten of these still costs one poster frame each instead
- * of ten full player bundles. Uses youtube-nocookie.
+ * A click-to-load facade. Until you press play, only the poster frame comes
+ * from YouTube, so a page with ten of these still costs one poster frame each
+ * instead of ten full player bundles. Uses youtube-nocookie.
  */
 export function VideoCard({ video }: { video: PrepVideo }) {
   const [playing, setPlaying] = useState(false);
