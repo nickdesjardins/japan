@@ -28,6 +28,8 @@ const byId = (id) => data.scheduleEvents.find((event) => event.id === id);
 test("every existing transit leg is represented, with unique stable IDs, valid dates and costs", () => {
   const ids = new Set(data.scheduleEvents.map((event) => event.id));
   assert.equal(ids.size, data.scheduleEvents.length);
+  // The temple's spelling was corrected later: calendars imported before that must still recognise its events.
+  for (const id of ["day-3-5344d170", "day-3-e57a1c88", "day-3-94bb1284"]) assert.ok(ids.has(id), id);
   for (const day of transitDays) {
     const imported = data.tripEvents.filter((event) => event.chapter === day.chapter && !event.id.endsWith("port-window"));
     assert.equal(imported.length, day.legs.length, day.chapter);

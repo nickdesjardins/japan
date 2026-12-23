@@ -192,8 +192,10 @@ const legTitles: Record<string, string> = {
 };
 
 function stableLegId(chapter: string, leg: TransitLeg): string {
+  // The temple keeps its earlier spelling here, so calendars that already hold these events recognise them.
+  const key = `${leg.mode}|${leg.from}|${leg.to}`.replace("Masobyō", "Masōbyō");
   let hash = 2166136261;
-  for (const char of `${leg.mode}|${leg.from}|${leg.to}`) hash = Math.imul(hash ^ char.charCodeAt(0), 16777619);
+  for (const char of key) hash = Math.imul(hash ^ char.charCodeAt(0), 16777619);
   return `${chapter}-${(hash >>> 0).toString(16)}`;
 }
 const clock = (text?: string) => text?.match(/\d{2}:\d{2}/)?.[0];

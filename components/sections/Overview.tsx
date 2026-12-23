@@ -55,7 +55,7 @@ export function Overview() {
             label="Sails from"
             value={voyage.homePort}
             script={voyage.homePortScript}
-            note="The timber-decked terminal locals call the whale's back. No railings on the roof, just a grass-and-wood field over the water."
+            note="The timber-decked terminal locals call the whale's back. The roof is a grass-and-wood field over the water."
           />
           <Detail
             label="The long way there"

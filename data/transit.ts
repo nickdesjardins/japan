@@ -134,7 +134,7 @@ export const transitDays: TransitDay[] = [
         arrive: "11:00",
         note: "Bags are tagged straight through to Narita — this is a single nonstop sector, so they are not touched again until the belt at NRT. At the gate 2 h 05 min before departure, with nothing left to do.",
         caution:
-          "There is no curbside check-in. Air Canada does not offer it anywhere in Canada; the only kerbside service is accessibility assistance arranged with the airport. Leaving at 08:30 rather than 09:15 puts you at the kerb 3 h 35 min before departure, which clears the 3 h 30 min Aéroports de Montréal recommends at peak — the earlier 09:15 start met the three-hour minimum and missed the recommendation.",
+          "There is no kerbside check-in. Air Canada does not offer it anywhere in Canada; the only kerbside service is accessibility assistance arranged with the airport. Leaving at 08:30 rather than 09:15 puts you at the kerb 3 h 35 min before departure, which clears the 3 h 30 min Aéroports de Montréal recommends at peak — the earlier 09:15 start met the three-hour minimum and missed the recommendation.",
       },
       {
         mode: "plane",
@@ -278,7 +278,7 @@ export const transitDays: TransitDay[] = [
         depart: "20:05",
         arrive: "20:30",
         caution:
-          "The forecourt and the floodlit gate are there whatever the hour, but Kanteibyō's incense desk keeps its own closing time and it is not published anywhere reliable — assume it may be shut by eight. If it is, tonight is the gate, the roof carvings and the light, and the five-censer ritual moves to Masōbyō tomorrow morning, which is already built to hold it.",
+          "The forecourt and the floodlit gate are there whatever the hour, but Kanteibyō's incense desk keeps its own closing time and it is not published anywhere reliable — assume it may be shut by eight. If it is, tonight is the gate, the roof carvings and the light, and the five-censer ritual moves to Masobyō tomorrow morning, which is already built to hold it.",
       },
       {
         mode: "stay",
@@ -340,7 +340,7 @@ export const transitDays: TransitDay[] = [
       {
         mode: "walk",
         from: "Hyatt Regency Yokohama",
-        to: "Yokohama Masōbyō — 横濱媽祖廟, Yamashita-chō 136",
+        to: "Yokohama Masobyō — 横濱媽祖廟, Yamashita-chō 136",
         arrivesAt: "yokohama-masobyo",
         means:
           "South through Chinatown's back streets, still shaded and still cool at this hour. No car, no driver, no meter — the whole morning happens inside a ten-minute walking radius of the hotel door.",
@@ -354,7 +354,7 @@ export const transitDays: TransitDay[] = [
       },
       {
         mode: "stay",
-        from: "Yokohama Masōbyō",
+        from: "Yokohama Masobyō",
         to: "Incense, dragons, and the Wednesday tai chi",
         means:
           "Opens 09:00, grounds free. Buy the five-stick incense set at the desk (¥500) and walk the five numbered censers in order. Then the courtyard: a free tai chi circle meets there Wednesdays and Saturdays 09:00–10:00, reception from 08:45, no booking, and visitors who simply turn up are welcome. Join it or sit and watch it.",
@@ -369,7 +369,7 @@ export const transitDays: TransitDay[] = [
       },
       {
         mode: "walk",
-        from: "Yokohama Masōbyō",
+        from: "Yokohama Masobyō",
         to: "Uranai Yakata Airi — 占い館 愛梨",
         means:
           "North through Chinatown's inner lanes, level the whole way. Three branches, all a few doors apart: the main store in the Kamome market at Yamashita-chō 187, the Shanghai Road branch at 192-2, and the Tenchōmon branch also at 187 on Kanteibyō-dōri.",
@@ -441,7 +441,7 @@ export const transitDays: TransitDay[] = [
         from: "The terminal roof",
         to: "The whale's back, before you are anybody's passenger",
         means:
-          "Out onto kujira no senaka — Brazilian ipe decking, no columns, no steps, no right angles, open to anyone twenty-four hours a day. Your ship fills the northern edge close enough to read her rivets.",
+          "Out onto kujira no senaka — Brazilian ipe decking, no columns, no right angles, open to anyone twenty-four hours a day. Your ship fills the northern edge close enough to read her rivets.",
         duration: "25 min",
         minutes: 25,
         depart: "11:32",
@@ -582,7 +582,7 @@ export const transitDays: TransitDay[] = [
         arrive: "08:45",
         arrivesAt: "ryugusha-shrine",
         note:
-          "Vermillion hall, green roof, and no gap at all between it and the ocean. Watatsumi Ōkami lives here — the sea kami Japan reads as Ryūjin the dragon, and the shrine is named for his palace. Two bows, two claps, one bow, straight out over the bay.",
+          "Vermillion hall, green roof. Watatsumi Ōkami lives here — the sea kami Japan reads as Ryūjin the dragon, and the shrine is named for his palace. Two bows, two claps, one bow, straight out over the bay.",
       },
       {
         mode: "stay",
@@ -651,14 +651,14 @@ export const transitDays: TransitDay[] = [
         from: "Toba Marine Terminal",
         to: "Pearl Island & Aquarium pier, aboard the Ryūgū-jō",
         means:
-          "鳥羽湾めぐり遊覧船「龍宮城」 — a 360-passenger sightseeing boat built as the undersea Dragon Palace itself, with Urashima Tarō and Princess Otohime standing on the superstructure. Sit at the REAR of the 1F cabin.",
+          "鳥羽湾めぐり遊覧船「龍宮城」 — a 360-passenger sightseeing boat built as the undersea Dragon Palace itself, with Urashima Tarō on a turtle at the bow and Princess Otohime on the roof. Sit at the REAR of the 1F cabin.",
         duration: "35 min",
         minutes: 35,
         depart: "10:00",
         arrive: "10:35",
         arrivesAt: "toba-ryugujo-boat",
         note:
-          "This is the whole voyage's theme, afloat and seated: not a shrine to the dragon king but his palace, with the story's two characters on the roof. The castle is on the outside, so you get all of it from your seat and from the pier — the 2F Otohime throne room and the 3F deck are stairs only and cost you nothing to skip. The boat calls at Dolphin Island on the way; stay aboard. The full loop is about fifty minutes, of which this is the long leg.",
+          "This is the whole voyage's theme, afloat and seated: not a shrine to the dragon king but his palace, with the story's two characters aboard. The castle is on the outside, so you get all of it from your seat and from the pier — the 2F Otohime throne room and the 3F deck are stairs only and cost you nothing to skip. The boat calls at Dolphin Island on the way; stay aboard. The full loop is about fifty minutes, of which this is the long leg.",
         caution:
           "A covered ramp down to a floating pontoon — the gradient changes with the tide — then one step-over threshold at the door, with staff on hand. The front of the 1F cabin has two low steps; only the rear is genuinely step-free.",
       },
@@ -1069,7 +1069,7 @@ export const transitDays: TransitDay[] = [
         from: "Jungmun Saekdal Beach",
         to: "The swim, and the sound the divers make",
         means:
-          "Black, grey, red and white volcanic sand under basalt cliffs, a sea cave fifteen metres tall at the east end, and haenyeo working the water offshore. Eighty minutes in and out of the water, which is what the whole day was built for — and twenty more than the garden version of this day allowed.",
+          "Black, grey, red and white grains of volcanic sand under basalt cliffs, a sea cave fifteen metres tall at the east end, and haenyeo working the water offshore. Eighty minutes in and out of the water, which is what the whole day was built for — and twenty more than the garden version of this day allowed.",
         duration: "1 h 20 min",
         minutes: 80,
         depart: "10:20",

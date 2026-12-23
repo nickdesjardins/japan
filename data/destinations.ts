@@ -84,7 +84,7 @@ export const destinations: Destination[] = [
     day: "Day 2 · Tuesday, 20 July 2027",
     tagline: "The doors sigh open, someone bows, and Japan begins in traffic-cone orange.",
     story:
-      "The cabin doors sigh open and Terminal 1 takes you in — a long ribbon of glass and steel that has been receiving the world since 1978. You clear immigration beneath signage in four scripts, and the first thing that happens is not a stamp but a bow: the officer, the baggage attendant, the woman at the kiosk. Outside, Japan announces itself as heat, wet and cicada-loud. Then you find the curb, and there it is, unmistakable in traffic-cone orange — the Airport Limousine. A white-gloved loader weighs your case, tags it, hands you the stub, and bows to the departing bus. For the next hour and forty minutes you sleep and wake against the glass while Chiba dissolves into Tokyo Bay: container cranes standing like grazing herons, the long silver reach of the bridges. Then the doors open in Yokohama, and the air tastes of salt.",
+      "The cabin doors sigh open and Terminal 1 takes you in — a long ribbon of glass and steel that has been receiving the world since 1978. You clear immigration beneath signage in four scripts, and the first thing that happens is not a stamp but a bow: the officer, the baggage attendant, the woman at the kiosk. Outside, Japan announces itself as heat, wet and cicada-loud. Then you find the kerb, and there it is, unmistakable in traffic-cone orange — the Airport Limousine. A white-gloved loader weighs your case, tags it, hands you the stub, and bows to the departing bus. For the next hour and forty minutes you sleep and wake against the glass while Chiba dissolves into Tokyo Bay: container cranes standing like grazing herons, the long silver reach of the bridges. Then the doors open in Yokohama, and the air tastes of salt.",
     myth: {
       title: "The Immovable Fire King of Narita",
       text:
@@ -189,7 +189,7 @@ export const destinations: Destination[] = [
   },
   {
     id: "yokohama-masobyo",
-    name: "Yokohama Masōbyō — the Temple of the Sea Goddess",
+    name: "Yokohama Masobyō — the Temple of the Sea Goddess",
     japaneseName: "橫濱媽祖廟",
     romaji: "Yokohama Masobyō",
     day: "Day 3 · Wednesday, 21 July 2027 · morning",
@@ -235,7 +235,7 @@ export const destinations: Destination[] = [
     day: "Day 3 · Wednesday, 21 July 2027",
     tagline: "A wooden deck with no pillars and no straight lines, and a white wall of ship.",
     story:
-      "Ōsanbashi does not look like a terminal. It looks like something surfacing. You walk up a ramp and out onto a rooftop of Brazilian ipe, warm underfoot, folded and rippling like a dune — no columns anywhere, no steps, no right angles, grass growing in the hollows. Yokohama named it kujira no senaka, the whale's back, and once you are standing on it you cannot unsee the animal. To one side Minato Mirai stacks itself into the sky; to the other, the Bay Bridge. And filling the whole northern edge, close enough to read her rivets, Diamond Princess — 115,875 tons of her, built in Nagasaki, the first Princess ship ever launched from a Japanese yard. At 15:00 the horn goes, a note you feel in your sternum, and it is the wooden deck that slides away from you, and Japan begins to move.",
+      "Ōsanbashi does not look like a terminal. It looks like something surfacing. You walk up a ramp and out onto a rooftop of Brazilian ipe, warm underfoot, folded and rippling like a dune — no columns anywhere, no right angles, grass growing in the hollows. Yokohama named it kujira no senaka, the whale's back, and once you are standing on it you cannot unsee the animal. To one side Minato Mirai stacks itself into the sky; to the other, the Bay Bridge. And filling the whole northern edge, close enough to read her rivets, Diamond Princess — 115,875 tons of her, built in Nagasaki, the first Princess ship ever launched from a Japanese yard. At 15:00 the horn goes, a note you feel in your sternum, and it is the wooden deck that slides away from you, and Japan begins to move.",
     myth: {
       title: "Ryūgū-jō, the Palace Under the Sea",
       text:
@@ -312,7 +312,7 @@ export const destinations: Destination[] = [
     day: "Day 4 · Thursday, 22 July 2027",
     tagline: "A red-and-green shrine at the tideline, named for the dragon king's palace itself.",
     story:
-      "Follow the path east from the Wedded Rocks, past the last of the frogs, until the walkway simply runs out at the water's edge. Here is Ryugusha: a small hall in vermillion with a green roof, standing so close to the sea that spray reaches it in a blow. There is no gap at all between shrine and ocean. You bow twice, clap twice, bow once, and the sound of your hands goes straight out over the bay. Inside is Watatsumi Ōkami, great kami of the sea, whom Japan has long read as Ryūjin the dragon. Then walk back up the approach, where the mochi shops are steaming. Futami's own is ofuku-mochi, wave-shaped and filled with bean paste — skewered gohei-mochi turns up at stalls hereabouts too, though it belongs to inland Chūbu rather than to this shrine's rites.",
+      "Follow the path east from the Wedded Rocks, past the last of the frogs, until the walkway simply runs out at the water's edge. Here is Ryugusha: a small hall in vermillion with a green roof, standing so close to the sea that spray reaches it in a blow. You bow twice, clap twice, bow once, and the sound of your hands goes straight out over the bay. Inside is Watatsumi Ōkami, great kami of the sea, whom Japan has long read as Ryūjin the dragon. Then walk back up the approach, where the mochi shops are steaming. Futami's own is ofuku-mochi, wave-shaped and filled with bean paste — skewered gohei-mochi turns up at stalls hereabouts too, though it belongs to inland Chūbu rather than to this shrine's rites.",
     myth: {
       title: "Ryugu-jo, the Palace at the Bottom of the Sea",
       text:
@@ -344,7 +344,7 @@ export const destinations: Destination[] = [
     day: "Day 4 · Thursday, 22 July 2027",
     tagline: "Every other place on this trip points at the dragon's palace. This one is the palace.",
     story:
-      "You come down the covered ramp onto a floating pontoon that rises and falls with the tide, step over one raised threshold with a hand under your elbow, and sit down at the back of the lower cabin. Then you look up through the window and understand what you have got on. The superstructure above you is a castle — tiered roofs with upturned corners, vermillion and white and gold, the whole thing built to be Ryūgū-jō, the palace on the seabed. Standing out on the roofline are two figures: a fisherman in a straw hat, and beside him a woman in court robes. Urashima Tarō and Princess Otohime, riding above Toba Bay at a steady twelve knots. The engine takes hold, the pier slides away, and for thirty-five minutes the bay opens out — pearl rafts in rows, pine islands, the far shoulder of the Shima peninsula. The boat calls at Dolphin Island on the way. Stay in your seat. The castle is on the outside of this thing, which means you have already seen the best of it and never once climbed a stair.",
+      "You come down the covered ramp onto a floating pontoon that rises and falls with the tide, step over one raised threshold with a hand under your elbow, and sit down at the back of the lower cabin. Then you look up through the window and understand what you have got on. The superstructure above you is a castle — tiered green roofs with upturned corners, vermillion and white and gold, the whole thing built to be Ryūgū-jō, the palace on the seabed. Two figures travel with it: a golden fisherman seated on a turtle at the bow, and up on the roof a woman in court robes. Urashima Tarō and Princess Otohime, riding across Toba Bay at a steady twelve knots. The engine takes hold, the pier slides away, and for thirty-five minutes the bay opens out — pearl rafts in rows, pine islands, the far shoulder of the Shima peninsula. The boat calls at Dolphin Island on the way. Stay in your seat. The castle is on the outside of this thing, which means you have already seen the best of it and never once climbed a stair.",
     myth: {
       title: "The Box He Was Told Not to Open",
       text:
@@ -361,7 +361,7 @@ export const destinations: Destination[] = [
       { term: "funadama", script: "船霊", meaning: "the boat spirit sealed into a Japanese hull at building" },
     ],
     dragonConnection:
-      "Not a shrine to the dragon king, not a gate in his name, not a hall borrowing his address. For thirty-five minutes on this Thursday morning you are aboard the Dragon Palace itself, with the two people from the story standing on the roof above your head.",
+      "Not a shrine to the dragon king, not a gate in his name, not a hall borrowing his address. For thirty-five minutes on this Thursday morning you are aboard the Dragon Palace itself, with the fisherman from the story at the bow and the princess on the roof above your head.",
     accent: "#2E8C8C",
     accentText: "#49B3B3",
     image: tobaRyugujoBoat,
@@ -543,7 +543,7 @@ export const destinations: Destination[] = [
     day: "Day 7 · Sunday, 25 July 2027",
     tagline: "Four colours of volcanic sand and grandmothers who surface whistling from the deep.",
     story:
-      "You come down through the pines and the sand stops being one colour. Black, grey, red, white — jinmosal, Jeju calls it, ground out of the island's own lava and sorted into ribbons by the surf. Behind you a basalt headland rises in rusted columns; to the right the cliff opens into a sea cave fifteen metres tall, and inside it the rock folds like a lacquered screen. The water here is loud. Surfers wait beyond the break for the swell that makes Jungmun famous. Then you notice orange floats offshore, bobbing where no swimmer should be, and a sound carries across the water — a thin, ascending whistle. That is sumbisori, a haenyeo emptying her lungs after a minute under. She is seventy. She dives again. You stand in four colours of ash and understand you are on a volcano that never fully cooled.",
+      "You come down through the pines, look closely, and the sand stops being one colour. Grains of black, grey, red, white — jinmosal, Jeju calls it, ground out of the island's own lava and mixed by the surf. Behind you a basalt headland rises in rusted columns; to the right the cliff opens into a sea cave fifteen metres tall, and inside it the rock folds like a lacquered screen. The water here is loud. Surfers wait beyond the break for the swell that makes Jungmun famous. Then you notice orange floats offshore, bobbing where no swimmer should be, and a sound carries across the water — a thin, ascending whistle. That is sumbisori, a haenyeo emptying her lungs after a minute under. She is seventy. She dives again. You stand in four colours of ash and understand you are on a volcano that never fully cooled.",
     myth: {
       title: "The Dragon Who Stole the Jade of Hallasan",
       text:
@@ -713,7 +713,7 @@ export const destinations: Destination[] = [
     accentText: "#5093C6",
     image: gloverGarden,
     imageAlt:
-      "Nagasaki harbour from Glover Garden, with the Megami bridge and the cranes of the Mitsubishi shipyard.",
+      "Nagasaki harbour seen over the rooftops from Glover Garden, with the Megami bridge and the cranes of the Mitsubishi shipyard.",
     imageCredit: {
       title: "Nagasaki harbour and shipyards from Glover Garden, July 2017",
       author: "NevinThompson",
