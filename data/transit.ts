@@ -441,7 +441,7 @@ export const transitDays: TransitDay[] = [
         from: "The terminal roof",
         to: "The whale's back, before you are anybody's passenger",
         means:
-          "Out onto kujira no senaka — Brazilian ipe decking, no columns, no right angles, open to anyone twenty-four hours a day. Your ship fills the northern edge close enough to read her rivets.",
+          "Out onto kujira no senaka — Brazilian ipe decking, no columns, hardly a right angle, open to anyone twenty-four hours a day. Your ship fills the northern edge close enough to read her rivets.",
         duration: "25 min",
         minutes: 25,
         depart: "11:32",
@@ -1069,7 +1069,7 @@ export const transitDays: TransitDay[] = [
         from: "Jungmun Saekdal Beach",
         to: "The swim, and the sound the divers make",
         means:
-          "Black, grey, red and white grains of volcanic sand under basalt cliffs, a sea cave fifteen metres tall at the east end, and haenyeo working the water offshore. Eighty minutes in and out of the water, which is what the whole day was built for — and twenty more than the garden version of this day allowed.",
+          "Black, grey, red and white grains of shell and lava under basalt cliffs, a sea cave fifteen metres tall at the east end, and haenyeo working the water offshore. Eighty minutes in and out of the water, which is what the whole day was built for — and twenty more than the garden version of this day allowed.",
         duration: "1 h 20 min",
         minutes: 80,
         depart: "10:20",

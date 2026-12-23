@@ -122,7 +122,7 @@ export const chapters: Chapter[] = [
     placeScript: "서귀포 · 제주",
     kind: "port",
     headline: "Korea for a day, taken gently",
-    note: "The one foreign port, and the one with a kilometre of corridor at each end of it — so the day is deliberately short and in the right order. First the gorge at nine, while it is cool: an arched bridge over the falls with seven heavenly women carved along its flank, coming down to bathe. Then the swim, eighty minutes of it, on black and red and white volcanic sand. Then a long lunch, and back aboard by two with two hours still in hand. Two stops, never three — a third is what used to push this day past its own deadline.",
+    note: "The one foreign port, and the one with a kilometre of corridor at each end of it — so the day is deliberately short and in the right order. First the gorge at nine, while it is cool: an arched bridge over the falls with seven heavenly women carved along its flank, coming down to bathe. Then the swim, eighty minutes of it, on sand with black, red and white grains in it. Then a long lunch, and back aboard by two with two hours still in hand. Two stops, never three — a third is what used to push this day past its own deadline.",
     stops: ["cheonjeyeon-waterfall", "jungmun-beach"],
   },
   {
@@ -249,7 +249,7 @@ export const plainDays: PlainDay[] = [
     where: "Jeju Island, South Korea",
     tag: "Swimming day",
     what:
-      "The only day in a different country, so there is passport control on the way out and on the way back, and about a kilometre of covered walkway each time. First a waterfall at nine, while it is still cool and while the beach is closed anyway — you cross an arched bridge over the gorge with seven flying women carved along the side of it, look down at the falls, and come back. Then the beach, which has black, grey, red and white volcanic sand, for a proper swim — lifeguards are on from ten. Then a long lunch somewhere air-conditioned.",
+      "The only day in a different country, so there is passport control on the way out and on the way back, and about a kilometre of covered walkway each time. First a waterfall at nine, while it is still cool and while the beach is closed anyway — you cross an arched bridge over the gorge with seven flying women carved along the side of it, look down at the falls, and come back. Then the beach, where the sand has black, grey, red and white grains, for a proper swim — lifeguards are on from ten. Then a long lunch somewhere air-conditioned.",
     back: "Back on the ship by about 2pm. She sails at 4pm.",
   },
   {

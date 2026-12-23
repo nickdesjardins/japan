@@ -233,9 +233,9 @@ export const destinations: Destination[] = [
     japaneseName: "横浜港大さん橋国際客船ターミナル",
     romaji: "Yokohama-kō Ōsanbashi Kokusai Kyakusen Tāminaru",
     day: "Day 3 · Wednesday, 21 July 2027",
-    tagline: "A wooden deck with no pillars and no straight lines, and a white wall of ship.",
+    tagline: "A wooden deck with no pillars and hardly a right angle, and a white wall of ship.",
     story:
-      "Ōsanbashi does not look like a terminal. It looks like something surfacing. You walk up a ramp and out onto a rooftop of Brazilian ipe, warm underfoot, folded and rippling like a dune — no columns anywhere, no right angles, grass growing in the hollows. Yokohama named it kujira no senaka, the whale's back, and once you are standing on it you cannot unsee the animal. To one side Minato Mirai stacks itself into the sky; to the other, the Bay Bridge. And filling the whole northern edge, close enough to read her rivets, Diamond Princess — 115,875 tons of her, built in Nagasaki, the first Princess ship ever launched from a Japanese yard. At 15:00 the horn goes, a note you feel in your sternum, and it is the wooden deck that slides away from you, and Japan begins to move.",
+      "Ōsanbashi does not look like a terminal. It looks like something surfacing. You walk up a ramp and out onto a rooftop of Brazilian ipe, warm underfoot, folded and rippling like a dune — no columns anywhere, hardly a right angle, grass growing in the hollows. Yokohama named it kujira no senaka, the whale's back, and once you are standing on it you cannot unsee the animal. To one side Minato Mirai stacks itself into the sky; to the other, the Bay Bridge. And filling the whole northern edge, close enough to read her rivets, Diamond Princess — 115,875 tons of her, built in Nagasaki, the first Princess ship ever launched from a Japanese yard. At 15:00 the horn goes, a note you feel in your sternum, and it is the wooden deck that slides away from you, and Japan begins to move.",
     myth: {
       title: "Ryūgū-jō, the Palace Under the Sea",
       text:
@@ -541,9 +541,9 @@ export const destinations: Destination[] = [
     japaneseName: "중문색달해수욕장",
     romaji: "Jungmun Saekdal Haesuyokjang",
     day: "Day 7 · Sunday, 25 July 2027",
-    tagline: "Four colours of volcanic sand and grandmothers who surface whistling from the deep.",
+    tagline: "Four colours of sand and grandmothers who surface whistling from the deep.",
     story:
-      "You come down through the pines, look closely, and the sand stops being one colour. Grains of black, grey, red, white — jinmosal, Jeju calls it, ground out of the island's own lava and mixed by the surf. Behind you a basalt headland rises in rusted columns; to the right the cliff opens into a sea cave fifteen metres tall, and inside it the rock folds like a lacquered screen. The water here is loud. Surfers wait beyond the break for the swell that makes Jungmun famous. Then you notice orange floats offshore, bobbing where no swimmer should be, and a sound carries across the water — a thin, ascending whistle. That is sumbisori, a haenyeo emptying her lungs after a minute under. She is seventy. She dives again. You stand in four colours of ash and understand you are on a volcano that never fully cooled.",
+      "You come down through the pines onto Jinmosal, the long sand. Look closely, and it stops being one colour. Grains of black, grey, red, white — mostly shell and other remains of sea life, with the island's own lava mixed in by the surf. Behind you a basalt headland rises in rusted columns; to the right the cliff opens into a sea cave fifteen metres tall, and inside it the rock folds like a lacquered screen. The water here is loud. Surfers wait beyond the break for the swell that makes Jungmun famous. Then you notice orange floats offshore, bobbing where no swimmer should be, and a sound carries across the water — a thin, ascending whistle. That is sumbisori, a haenyeo emptying her lungs after a minute under. She is seventy. She dives again. You stand in four colours of sand, lava among the shell, and understand you are on a volcano that never fully cooled.",
     myth: {
       title: "The Dragon Who Stole the Jade of Hallasan",
       text:
@@ -556,7 +556,7 @@ export const destinations: Destination[] = [
     glossary: [
       { term: "haenyeo", script: "해녀 (海女)", meaning: "\"sea women\" — Jeju's breath-hold divers, many of them grandmothers" },
       { term: "sumbisori", script: "숨비소리", meaning: "the whistling exhalation a diver makes the instant she surfaces" },
-      { term: "jinmosal", script: "진모살", meaning: "Jeju's word for the beach's four-coloured volcanic sand" },
+      { term: "Jinmosal", script: "진모살", meaning: "\"long sand\" — the beach's original Jeju name" },
       { term: "Yongduam", script: "용두암 (龍頭岩)", meaning: "Dragon Head Rock, on Jeju's north coast at Jeju City" },
     ],
     dragonConnection:
