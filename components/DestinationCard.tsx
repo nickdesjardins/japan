@@ -3,8 +3,38 @@ import { MapLink } from "@/components/MapLink";
 import { ArrivalChain } from "@/components/TransitRail";
 import { Tilt } from "@/components/motion/Effects";
 import { Reveal } from "@/components/motion/Reveal";
-import type { Destination } from "@/data/destinations";
+import type { Destination, ImageCredit } from "@/data/destinations";
 import { arrivalLegs } from "@/data/transit";
+
+/** Title, author, licence and changes — everything the licence asks for, in one line. */
+function PhotoCredit({ credit: c }: { credit: ImageCredit }) {
+  const link =
+    "underline decoration-kincha/60 underline-offset-2 transition-colors hover:text-kin";
+
+  return (
+    <span className="mt-1.5 block text-[0.7rem]">
+      Photo:{" "}
+      <a href={c.source} target="_blank" rel="noreferrer" className={link}>
+        {c.titleJa ? (
+          <>
+            <span lang="ja">{c.titleJa}</span>{" "}
+          </>
+        ) : null}
+        {c.title}
+      </a>{" "}
+      by {c.author},{" "}
+      <a
+        href={c.licenceUrl}
+        target="_blank"
+        rel="noreferrer"
+        className={`whitespace-nowrap ${link}`}
+      >
+        {c.licence}
+      </a>
+      {c.changes ? `, ${c.changes}` : null}
+    </span>
+  );
+}
 
 export function DestinationCard({
   destination: d,
@@ -63,7 +93,10 @@ export function DestinationCard({
 
           <figcaption className="mt-6 flex items-baseline gap-3 text-xs text-nezu">
             <span className="h-px w-8 bg-kincha/50" aria-hidden="true" />
-            {d.imageAlt}
+            <span>
+              {d.imageAlt}
+              {d.imageCredit ? <PhotoCredit credit={d.imageCredit} /> : null}
+            </span>
           </figcaption>
         </Reveal>
 

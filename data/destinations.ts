@@ -2,7 +2,7 @@ import type { StaticImageData } from "next/image";
 
 import naritaArrival from "@/public/images/narita-arrival.jpg";
 import hyattYokohama from "@/public/images/hyatt-yokohama.jpg";
-import yokohamaChinatown from "@/public/images/yokohama-chinatown.jpg";
+import yokohamaChinatown from "@/public/images/yokohama-chinatown.webp";
 import yokohamaMasobyo from "@/public/images/yokohama-masobyo.webp";
 import osanbashiPier from "@/public/images/osanbashi-pier.jpg";
 import yeomijiGarden from "@/public/images/yeomiji-garden.webp";
@@ -36,6 +36,20 @@ export type GlossaryTerm = {
   meaning: string;
 };
 
+/** What a Creative Commons licence asks to be told beside the photograph. */
+export type ImageCredit = {
+  /** The Japanese part of the title, if it has one. Shown before `title`. */
+  titleJa?: string;
+  title: string;
+  author: string;
+  /** The page the photograph and its licence were taken from. */
+  source: string;
+  licence: string;
+  licenceUrl: string;
+  /** What was done to the photograph, e.g. "cropped". Left out if nothing was. */
+  changes?: string;
+};
+
 export type Destination = {
   id: string;
   name: string;
@@ -57,6 +71,8 @@ export type Destination = {
   accentText: string;
   image: StaticImageData;
   imageAlt: string;
+  /** Only for photographs used under a licence that asks for a credit. */
+  imageCredit?: ImageCredit;
 };
 
 export const destinations: Destination[] = [
@@ -151,7 +167,15 @@ export const destinations: Destination[] = [
     accent: "#8C1F2F",
     accentText: "#DC6879",
     image: yokohamaChinatown,
-    imageAlt: "The ornate painted gate and dragon roof carvings of Kanteibyo Temple.",
+    imageAlt:
+      "The gate of Kanteibyo Temple at night, dragons on its roof and the golden main hall lit up behind it.",
+    imageCredit: {
+      title: "Yokohama China Town Night View - 13",
+      author: "Kabacchi",
+      source: "https://www.flickr.com/photos/kabacchi/4836489614/",
+      licence: "CC BY 2.0",
+      licenceUrl: "https://creativecommons.org/licenses/by/2.0/",
+    },
   },
   {
     id: "yokohama-masobyo",
@@ -339,6 +363,13 @@ export const destinations: Destination[] = [
     accentText: "#4CA6B8",
     image: tobaAquarium,
     imageAlt: "Serena the dugong grazing in the Sea of Mermaids tank at Toba Aquarium.",
+    imageCredit: {
+      title: "Dugong ‘Serena’",
+      author: "foooomio",
+      source: "https://www.flickr.com/photos/foooomio/16483211620/",
+      licence: "CC BY 2.0",
+      licenceUrl: "https://creativecommons.org/licenses/by/2.0/",
+    },
   },
   {
     id: "katsurahama-beach",
@@ -377,9 +408,9 @@ export const destinations: Destination[] = [
     japaneseName: "海津見神社（桂浜龍王宮）",
     romaji: "Watatsumi-jinja / Katsurahama Ryūō-gū",
     day: "Day 5 · Friday, 23 July 2027",
-    tagline: "A red torii on the far cape, and a dragon king who rules the tides.",
+    tagline: "A white torii on the far cape, and a dragon king who rules the tides.",
     story:
-      "At the far end of the beach a small bridge crosses to Ryūō-misaki, and then the stone steps begin — steep, salt-worn, walled in by wind-cut green, climbing the rock in short flights until the vermillion torii opens onto nothing but sky and water. You are not going up them. From the Ryōma viewpoint at the other end of the crescent, reached by a ramp rather than a stair, you can see the whole thing: the red torii on the rock, the tiny hall beside it, and the surf working the cliff underneath. Dragon's head looking at dragon king, the length of the beach between. Ōwatatsumi-no-kami is enshrined here: safety at sea, full nets, rain when the fields want it, and, they add, good marriages. Fishermen out of Urado have asked here for centuries; tradition credits the Chōsokabe lords with founding it. There is usually no priest. You drop coins in the box, bow into the wind, and the sea answers by hitting the rocks.",
+      "At the far end of the beach a small bridge crosses to Ryūō-misaki, and then the stone steps begin — steep, salt-worn, walled in by wind-cut green, climbing the rock in short flights until the white torii opens onto nothing but sky and water. You are not going up them. From the Ryōma viewpoint at the other end of the crescent, reached by a ramp rather than a stair, you can see the whole thing: the white torii on the rock, the tiny hall beside it, and the surf working the cliff underneath. Dragon's head looking at dragon king, the length of the beach between. Ōwatatsumi-no-kami is enshrined here: safety at sea, full nets, rain when the fields want it, and, they add, good marriages. Fishermen out of Urado have asked here for centuries; tradition credits the Chōsokabe lords with founding it. There is usually no priest. You drop coins in the box, bow into the wind, and the sea answers by hitting the rocks.",
     myth: {
       title: "The Dragon Who Keeps the Tides",
       text:
@@ -400,7 +431,17 @@ export const destinations: Destination[] = [
     accent: "#7E2B36",
     accentText: "#CE6F7C",
     image: ryuotsuShrine,
-    imageAlt: "A small red shrine perched on the cliff above Katsurahama.",
+    imageAlt: "The small red and white shrine of the dragon king at Katsurahama, its doors standing open.",
+    imageCredit: {
+      titleJa: "海津見神社 龍王宮",
+      title: "Watatsumi Shrine",
+      author: "iloverjoa",
+      source:
+        "https://commons.wikimedia.org/wiki/File:%E6%B5%B7%E6%B4%A5%E8%A6%8B%E7%A5%9E%E7%A4%BE_%E9%BE%8D%E7%8E%8B%E5%AE%AE_Watatsumi_Shrine_-_panoramio.jpg",
+      licence: "CC BY 3.0",
+      licenceUrl: "https://creativecommons.org/licenses/by/3.0/",
+      changes: "cropped",
+    },
   },
   {
     id: "kanmon-straits",
@@ -679,7 +720,15 @@ export const destinations: Destination[] = [
     accent: "#23386B",
     accentText: "#6C89CF",
     image: asakusaViewHotel,
-    imageAlt: "The Tokyo Skytree lit up at night above the rooftops of Asakusa.",
+    imageAlt: "The Asakusa View Hotel rising above the street in Asakusa.",
+    imageCredit: {
+      title: "Asakusa View Hotel",
+      author: "Guilhem Vellut",
+      source: "https://www.flickr.com/photos/o_0/9633952253/",
+      licence: "CC BY 2.0",
+      licenceUrl: "https://creativecommons.org/licenses/by/2.0/",
+      changes: "cropped",
+    },
   },
   {
     id: "kaminarimon-gate",
@@ -741,7 +790,15 @@ export const destinations: Destination[] = [
     accent: "#4E7566",
     accentText: "#649783",
     image: sensojiDragonFountain,
-    imageAlt: "The bronze dragon of the Senso-ji purification fountain pouring water from its mouth.",
+    imageAlt:
+      "Two of the small bronze dragons at the dragon king's feet, pouring water into the Senso-ji fountain.",
+    imageCredit: {
+      title: "Water Dragons",
+      author: "Noli Fernan “Dudut” Perez",
+      source: "https://www.flickr.com/photos/kidperez/3293061858/",
+      licence: "CC BY 2.0",
+      licenceUrl: "https://creativecommons.org/licenses/by/2.0/",
+    },
   },
   {
     id: "sensoji-dragon-ceiling",

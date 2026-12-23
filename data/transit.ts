@@ -860,7 +860,7 @@ export const transitDays: TransitDay[] = [
         arrive: "12:15",
         arrivesAt: "ryuotsu-shrine",
         note:
-          "This is where you see the dragon king's shrine from, and it is the whole reason the climb is not on the plan. From up here you get the entire crescent — strung between Ryūzu-misaki, Dragon Head Cape, where you are standing, and Ryūō-misaki, Dragon King Cape, at the far end with its red torii and the vermilion Ryūō-gū on the rock. Dragon's head looking at dragon king, the beach between them. Getting to the shrine itself means the full length of the beach in unshaded sand and then a steep salt-worn stairway with no confirmed handrail, which is not what this trip is for — you have the torii, the hall and both capes from here.",
+          "This is where you see the dragon king's shrine from, and it is the whole reason the climb is not on the plan. From up here you get the entire crescent — strung between Ryūzu-misaki, Dragon Head Cape, where you are standing, and Ryūō-misaki, Dragon King Cape, at the far end with its white torii and the vermilion Ryūō-gū on the rock. Dragon's head looking at dragon king, the beach between them. Getting to the shrine itself means the full length of the beach in unshaded sand and then a steep salt-worn stairway with no confirmed handrail, which is not what this trip is for — you have the torii, the hall and both capes from here.",
       },
       {
         mode: "stay",
