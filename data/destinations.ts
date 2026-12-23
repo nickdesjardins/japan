@@ -1,28 +1,28 @@
 import type { StaticImageData } from "next/image";
 
-import naritaArrival from "@/public/images/narita-arrival.jpg";
-import hyattYokohama from "@/public/images/hyatt-yokohama.jpg";
+import naritaArrival from "@/public/images/narita-arrival.webp";
+import hyattYokohama from "@/public/images/hyatt-yokohama.webp";
 import yokohamaChinatown from "@/public/images/yokohama-chinatown.webp";
 import yokohamaMasobyo from "@/public/images/yokohama-masobyo.webp";
-import osanbashiPier from "@/public/images/osanbashi-pier.jpg";
+import osanbashiPier from "@/public/images/osanbashi-pier.webp";
 import yeomijiGarden from "@/public/images/yeomiji-garden.webp";
-import meotoIwa from "@/public/images/meoto-iwa.jpg";
-import ryugushaShrine from "@/public/images/ryugusha-shrine.jpg";
-import tobaRyugujoBoat from "@/public/images/toba-ryugujo-boat.jpg";
+import meotoIwa from "@/public/images/meoto-iwa.webp";
+import ryugushaShrine from "@/public/images/ryugusha-shrine.webp";
+import tobaRyugujoBoat from "@/public/images/toba-ryugujo-boat.webp";
 import tobaAquarium from "@/public/images/toba-aquarium.jpg";
-import katsurahamaBeach from "@/public/images/katsurahama-beach.jpg";
+import katsurahamaBeach from "@/public/images/katsurahama-beach.webp";
 import ryuotsuShrine from "@/public/images/ryuotsu-shrine.webp";
 import kanmonStraits from "@/public/images/kanmon-straits.webp";
-import jungmunBeach from "@/public/images/jungmun-beach.jpg";
-import cheonjeyeonWaterfall from "@/public/images/cheonjeyeon-waterfall.jpg";
-import sofukujiRyugumon from "@/public/images/sofukuji-ryugumon.jpg";
-import gloverGarden from "@/public/images/glover-garden.jpg";
-import izumiBath from "@/public/images/izumi-bath.jpg";
-import cocomoMakeover from "@/public/images/cocomo-makeover.jpg";
+import jungmunBeach from "@/public/images/jungmun-beach.webp";
+import cheonjeyeonWaterfall from "@/public/images/cheonjeyeon-waterfall.webp";
+import sofukujiRyugumon from "@/public/images/sofukuji-ryugumon.webp";
+import gloverGarden from "@/public/images/glover-garden.webp";
+import izumiBath from "@/public/images/izumi-bath.webp";
+import cocomoMakeover from "@/public/images/cocomo-makeover.webp";
 import asakusaViewHotel from "@/public/images/asakusa-view-hotel.webp";
-import kaminarimonGate from "@/public/images/kaminarimon-gate.jpg";
+import kaminarimonGate from "@/public/images/kaminarimon-gate.webp";
 import sensojiDragonFountain from "@/public/images/sensoji-dragon-fountain.jpg";
-import sensojiDragonCeiling from "@/public/images/sensoji-dragon-ceiling.jpeg";
+import sensojiDragonCeiling from "@/public/images/sensoji-dragon-ceiling.webp";
 
 /**
  * Every port on this voyage is anchored in sea-dragon mythology — which is
@@ -105,7 +105,17 @@ export const destinations: Destination[] = [
     accent: "#E07A3F",
     accentText: "#D57D4A",
     image: naritaArrival,
-    imageAlt: "An orange Airport Limousine coach waiting at the kerb of Narita Terminal 1.",
+    imageAlt:
+      "An orange and white Airport Limousine coach setting down passengers outside Narita Airport Terminal 1.",
+    imageCredit: {
+      title: "Airport Limousine Bus Narita Intl. Airport South Wing",
+      author: "Rsa",
+      source:
+        "https://commons.wikimedia.org/wiki/File:Airport_Limousine_Bus_Narita_Intl._Airport_South_Wing.jpg",
+      licence: "CC BY-SA 3.0",
+      licenceUrl: "https://creativecommons.org/licenses/by-sa/3.0/",
+      changes: "cropped",
+    },
   },
   {
     id: "hyatt-yokohama",
@@ -136,7 +146,7 @@ export const destinations: Destination[] = [
     accent: "#24406B",
     accentText: "#638CCA",
     image: hyattYokohama,
-    imageAlt: "The Hyatt Regency Yokohama rising above the Minato Mirai waterfront.",
+    imageAlt: "The Hyatt Regency Yokohama rising above the street trees of Yamashita-cho.",
   },
   {
     id: "yokohama-chinatown",
@@ -207,7 +217,15 @@ export const destinations: Destination[] = [
     accentText: "#DCB44E",
     image: yokohamaMasobyo,
     imageAlt:
-      "One of Yokohama Chinatown's painted street gates, on the eight-minute walk down to the Mazu temple.",
+      "The temple of Mazu in Yokohama Chinatown, framed by its gate of painted and gilded dragons.",
+    imageCredit: {
+      title: "Yokohama Ma Zu Miao in Yokohama Chinatown, Naka-ku, Yokohama, Japan, 2024 May",
+      author: "Simo Räsänen",
+      source:
+        "https://commons.wikimedia.org/wiki/File:Yokohama_Ma_Zu_Miao_in_Yokohama_Chinatown,_Naka-ku,_Yokohama,_Japan,_2024_May.jpg",
+      licence: "CC BY-SA 4.0",
+      licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+    },
   },
   {
     id: "osanbashi-pier",
@@ -239,6 +257,14 @@ export const destinations: Destination[] = [
     accentText: "#4198AA",
     image: osanbashiPier,
     imageAlt: "The Diamond Princess berthed along the timber deck of Osanbashi Pier.",
+    imageCredit: {
+      title: "DiamondPrincess at Yokohama JUN20140 B",
+      author: "Ka23 13",
+      source: "https://commons.wikimedia.org/wiki/File:DiamondPrincess_at_Yokohama_JUN20140_B.jpg",
+      licence: "CC BY-SA 4.0",
+      licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+      changes: "cropped",
+    },
   },
   {
     id: "meoto-iwa",
@@ -269,7 +295,14 @@ export const destinations: Destination[] = [
     accent: "#D9A441",
     accentText: "#D4A246",
     image: meotoIwa,
-    imageAlt: "The Wedded Rocks at Futami, joined above the water by a heavy straw shimenawa rope.",
+    imageAlt: "The Wedded Rocks at Futami, joined above the water by heavy straw shimenawa ropes.",
+    imageCredit: {
+      title: "Meoto-iwa",
+      author: "Alpsdake",
+      source: "https://commons.wikimedia.org/wiki/File:Meoto-iwa.jpg",
+      licence: "CC BY-SA 4.0",
+      licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+    },
   },
   {
     id: "ryugusha-shrine",
@@ -300,7 +333,8 @@ export const destinations: Destination[] = [
     accent: "#B23A2E",
     accentText: "#D66B61",
     image: ryugushaShrine,
-    imageAlt: "Ryugusha, the small vermillion sea-dragon shrine standing at the tideline.",
+    imageAlt:
+      "Ryugusha, the small vermillion shrine of the sea god Watatsumi, behind its stone torii at Futami.",
   },
   {
     id: "toba-ryugujo-boat",
@@ -331,7 +365,16 @@ export const destinations: Destination[] = [
     accent: "#2E8C8C",
     accentText: "#49B3B3",
     image: tobaRyugujoBoat,
-    imageAlt: "The Ryugu-jo sightseeing boat, built as a tiered vermillion castle, crossing Toba Bay.",
+    imageAlt:
+      "The Ryugu-jo sightseeing boat, its decks built as a red and green palace, crossing Toba Bay.",
+    imageCredit: {
+      title: "Ship Ryugujo by Shima Marine Leisure",
+      author: "Miyuki Meinaka",
+      source: "https://commons.wikimedia.org/wiki/File:Ship_Ryugujo_by_Shima_Marine_Leisure.jpg",
+      licence: "CC BY-SA 3.0",
+      licenceUrl: "https://creativecommons.org/licenses/by-sa/3.0/",
+      changes: "cropped",
+    },
   },
   {
     id: "toba-aquarium",
@@ -401,6 +444,15 @@ export const destinations: Destination[] = [
     accentText: "#6E8FB4",
     image: katsurahamaBeach,
     imageAlt: "The pine-framed crescent of Katsurahama beach on the Pacific coast of Kochi.",
+    imageCredit: {
+      titleJa: "桂浜",
+      title: "(Katsurahama)",
+      author: "kdewa",
+      source: "https://commons.wikimedia.org/wiki/File:%E6%A1%82%E6%B5%9C_-_panoramio.jpg",
+      licence: "CC BY 3.0",
+      licenceUrl: "https://creativecommons.org/licenses/by/3.0/",
+      changes: "cropped",
+    },
   },
   {
     id: "ryuotsu-shrine",
@@ -472,7 +524,16 @@ export const destinations: Destination[] = [
     accent: "#22344F",
     accentText: "#6A8CBF",
     image: kanmonStraits,
-    imageAlt: "The Kanmon Bridge seen from the water, spanning the strait between Honshu and Kyushu.",
+    imageAlt:
+      "A cruise ship passing the Kanmon Bridge, which spans the strait between Honshu and Kyushu.",
+    imageCredit: {
+      title: "LegendOfTheSeas KanmonStraits Japan 04MAY2012",
+      author: "Ka23 13",
+      source:
+        "https://commons.wikimedia.org/wiki/File:LegendOfTheSeas_KanmonStraits_Japan_04MAY2012.jpg",
+      licence: "CC BY-SA 4.0",
+      licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+    },
   },
   {
     id: "jungmun-beach",
@@ -503,7 +564,14 @@ export const destinations: Destination[] = [
     accent: "#2E5F6E",
     accentText: "#4997AF",
     image: jungmunBeach,
-    imageAlt: "The volcanic multi-coloured sand and basalt cliffs of Jungmun Saekdal beach.",
+    imageAlt: "Surf running up the sand at Jungmun Saekdal beach, below its wooded cliffs.",
+    imageCredit: {
+      title: "Surf at Jungmun Beach Jeju Island Korea",
+      author: "amanderson2",
+      source: "https://www.flickr.com/photos/amanderson/15051930632/",
+      licence: "CC BY 2.0",
+      licenceUrl: "https://creativecommons.org/licenses/by/2.0/",
+    },
   },
   {
     id: "yeomiji-garden",
@@ -534,7 +602,15 @@ export const destinations: Destination[] = [
     accent: "#2E7D5B",
     accentText: "#6FC49B",
     image: yeomijiGarden,
-    imageAlt: "Inside the glass dome at Yeomiji — tropical planting, a water channel and the roof struts overhead.",
+    imageAlt: "Under the glass roof at Yeomiji in 2008, with the lift tower behind a flower bed.",
+    imageCredit: {
+      title: "Yeomiji Botanical Gardens II",
+      author: "A____ R__",
+      source: "https://www.flickr.com/photos/87306261@N00/2956454735/",
+      licence: "CC BY-SA 2.0",
+      licenceUrl: "https://creativecommons.org/licenses/by-sa/2.0/",
+      changes: "cropped",
+    },
   },
   {
     id: "cheonjeyeon-waterfall",
@@ -565,7 +641,8 @@ export const destinations: Destination[] = [
     accent: "#2F7A63",
     accentText: "#3C9B7E",
     image: cheonjeyeonWaterfall,
-    imageAlt: "Cheonjeyeon waterfall dropping into its turquoise pool through dense green forest.",
+    imageAlt:
+      "The second of Cheonjeyeon's three falls, dropping into a blue-green pool between wooded slopes.",
   },
   {
     id: "sofukuji-ryugumon",
@@ -596,7 +673,15 @@ export const destinations: Destination[] = [
     accent: "#C8442E",
     accentText: "#D86D5B",
     image: sofukujiRyugumon,
-    imageAlt: "The Ryugu-mon, the red-and-white Chinese-style Dragon Palace Gate at Sofuku-ji.",
+    imageAlt: "The Ryugu-mon, the red Chinese-style Dragon Palace Gate at Sofuku-ji.",
+    imageCredit: {
+      title: "Ryugu-mon (Sanmon) gate of Sofuku-ji, Nagasaki, August 2019",
+      author: "NevinThompson",
+      source:
+        "https://commons.wikimedia.org/wiki/File:Ryugu-mon_(Sanmon)_gate_of_Sofuku-ji,_Nagasaki,_August_2019.jpg",
+      licence: "CC BY-SA 4.0",
+      licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+    },
   },
   {
     id: "glover-garden",
@@ -627,7 +712,17 @@ export const destinations: Destination[] = [
     accent: "#2F6690",
     accentText: "#5093C6",
     image: gloverGarden,
-    imageAlt: "The view over Nagasaki harbour from the terraces of Glover Garden.",
+    imageAlt:
+      "Nagasaki harbour from Glover Garden, with the Megami bridge and the cranes of the Mitsubishi shipyard.",
+    imageCredit: {
+      title: "Nagasaki harbour and shipyards from Glover Garden, July 2017",
+      author: "NevinThompson",
+      source:
+        "https://commons.wikimedia.org/wiki/File:Nagasaki_harbour_and_shipyards_from_Glover_Garden,_July_2017.jpg",
+      licence: "CC BY-SA 4.0",
+      licenceUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
+      changes: "cropped",
+    },
   },
   {
     id: "izumi-bath",
@@ -658,7 +753,14 @@ export const destinations: Destination[] = [
     accent: "#5C7F6E",
     accentText: "#6B9480",
     image: izumiBath,
-    imageAlt: "The Izumi Japanese bath aboard the Diamond Princess, its cypress tubs facing the ocean.",
+    imageAlt: "An open-air pool on the Diamond Princess in 2014; the ship also has the Izumi bath.",
+    imageCredit: {
+      title: "Diamond Princess 0166",
+      author: "Jnn at English Wikipedia",
+      source: "https://commons.wikimedia.org/wiki/File:Diamond_Princess_0166.JPG",
+      licence: "CC BY-SA 2.1 JP",
+      licenceUrl: "https://creativecommons.org/licenses/by-sa/2.1/jp/",
+    },
   },
   {
     id: "cocomo-makeover",
@@ -689,7 +791,8 @@ export const destinations: Destination[] = [
     accent: "#B03A4A",
     accentText: "#CF6D7A",
     image: cocomoMakeover,
-    imageAlt: "A studio portrait from a geisha and samurai makeover session in Asakusa.",
+    imageAlt:
+      "White make-up on the nape, two prongs of bare skin left unpainted; photographed in Kyoto.",
   },
   {
     id: "asakusa-view-hotel",
@@ -760,6 +863,15 @@ export const destinations: Destination[] = [
     accentText: "#DA6861",
     image: kaminarimonGate,
     imageAlt: "The giant red lantern hanging beneath the Thunder Gate at Asakusa.",
+    imageCredit: {
+      titleJa: "浅草寺雷門",
+      title: "20250719-P1070620",
+      author: "くろふね",
+      source:
+        "https://commons.wikimedia.org/wiki/File:%E6%B5%85%E8%8D%89%E5%AF%BA%E9%9B%B7%E9%96%8020250719-P1070620.jpg",
+      licence: "CC BY 4.0",
+      licenceUrl: "https://creativecommons.org/licenses/by/4.0/",
+    },
   },
   {
     id: "sensoji-dragon-fountain",
@@ -829,6 +941,14 @@ export const destinations: Destination[] = [
     accent: "#C9A227",
     accentText: "#C29F2E",
     image: sensojiDragonCeiling,
-    imageAlt: "The golden dragon painted across the ceiling of the Senso-ji main hall.",
+    imageAlt:
+      "The golden dragon of the Kinryu-no-mai dance, its head raised before the temple roofs at Senso-ji.",
+    imageCredit: {
+      title: "Sensō-ji Temple",
+      author: "Hideyuki KAMON",
+      source: "https://www.flickr.com/photos/hyougushi/116151868/",
+      licence: "CC BY-SA 2.0",
+      licenceUrl: "https://creativecommons.org/licenses/by-sa/2.0/",
+    },
   },
 ];
